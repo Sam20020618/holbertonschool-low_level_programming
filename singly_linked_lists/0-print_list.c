@@ -17,6 +17,7 @@ return (0);
 }
 while (h != NULL)
 {
+printf("[%u] %s\n", h->len h->str);
 count++;
 h = h->next;
 }
