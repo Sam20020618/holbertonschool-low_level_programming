@@ -20,7 +20,12 @@ if (new == NULL)
 return (NULL);
 }
 
-new->str = str;
+new->str = strdup(str);
+if (new->str == NULL)
+{
+free(new);
+return (NULL);
+}
 new->next = *head;
 *head = new;
 return (*head);
