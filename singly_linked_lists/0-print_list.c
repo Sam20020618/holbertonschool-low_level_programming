@@ -15,7 +15,6 @@ while (h != NULL)
 if (h->str == NULL)
 {
 printf("[0] (nil)\n");
-return (0);
 }
 else
 {
