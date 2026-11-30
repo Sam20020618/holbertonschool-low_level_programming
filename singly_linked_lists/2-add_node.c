@@ -8,7 +8,8 @@
 
 list_t *add_node(list_t **head, const char *str)
 {
-struct list_t *new = (struct list_t *)malloc(sizeof(struct list_t));
+list_t *new;
+new = malloc(sizeof(list_t));
 if (head == NULL)
 {
 return (NULL);
@@ -22,5 +23,5 @@ return (NULL);
 new->str = str;
 new->next = *head;
 *head = new;
-return (head);
+return (*head);
 }
