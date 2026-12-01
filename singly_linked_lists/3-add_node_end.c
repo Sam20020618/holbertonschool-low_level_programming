@@ -8,7 +8,7 @@
 
 list_t *add_node_end(list_t **head, const char *str)
 {
-list_t *new;
+list_t *new, *temp;
 unsigned int len;
 len = 0;
 new = malloc(sizeof(list_t));
@@ -34,6 +34,12 @@ len++;
 }
 new->len = len;
 new->next = NULL;
-head->next = new;
-return (*head);
+
+temp = *head;
+while (temp-> != NULL)
+{
+temp->next = new;
+}
+temp->next = new;
+return (new);
 }
