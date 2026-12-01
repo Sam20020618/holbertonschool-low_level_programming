@@ -30,7 +30,7 @@ return (NULL);
 }
 while (str && str[len] != '\0')
 {
-len ++;
+len++;
 }
 new->len = len;
 new->next = *head;
