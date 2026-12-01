@@ -36,7 +36,7 @@ new->len = len;
 new->next = NULL;
 
 temp = *head;
-while (temp-> != NULL)
+while (temp->next != NULL)
 {
 temp->next = new;
 }
