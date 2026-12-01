@@ -11,12 +11,12 @@ list_t *add_node_end(list_t **head, const char *str)
 list_t *new, *temp;
 unsigned int len;
 len = 0;
-new = malloc(sizeof(list_t));
 if (head == NULL)
 {
 return (NULL);
 }
 
+new = malloc(sizeof(list_t));
 if (new == NULL)
 {
 return (NULL);
@@ -43,7 +43,7 @@ return (new);
 temp = *head;
 while (temp->next != NULL)
 {
-temp->next = new;
+temp = temp->next;
 }
 temp->next = new;
 return (new);
