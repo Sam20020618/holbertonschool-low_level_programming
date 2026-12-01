@@ -1,0 +1,39 @@
+#include "lists.h"
+/**
+* add_node_end - Add node to the end
+* @head: The link list
+* @str: The string to add
+* Return: head
+*/
+
+list_t *add_node_end(list_t **head, const char *str)
+{
+list_t *new;
+unsigned int len;
+len = 0;
+new = malloc(sizeof(list_t));
+if (head == NULL)
+{
+return (NULL);
+}
+
+if (new == NULL)
+{
+return (NULL);
+}
+
+new->str = strdup(str);
+if (new->str == NULL)
+{
+free(new);
+return (NULL);
+}
+while (str && str[len] != '\0')
+{
+len++;
+}
+new->len = len;
+new->next = NULL;
+head->next = new;
+return (*head);
+}
