@@ -11,4 +11,9 @@ This Valgrind error shows up because the program is trying to read b[3], which r
 
 A small error that I saw within the AI guide was that it was thinking that b[3] = 1324 rather than 1234 which is the correct line of code used within the program. 
 
-# 
+# heap_example.c
+Within this program, Valgrind reported one main issue:
+1. 6 bytes in 1 blocks are definitely lost in loss record 1 of 1
+This Valgrind error shows up because not all of the memory is freed from the heap. Within the program, bob is fully freed, as the program frees bob->name followed by free(bob).In the case of alice the program never freed her name and instead just freed the alice variable. Because of this, alice->name is still located inside the memory heap and is now impossible to free, causing a memory leak. This is a memory leak that can consume more RAM, giving the operating system a chance to fail.
+
+When checking with AI, I found no issues with what it was saying other than it repeating information over and over again.
