@@ -21,9 +21,12 @@ The order in which the program works is as follows:
 3. inside of the make_numbers an *arr is created and is allocated to the heap using malloc.
 4. The arr variable is filled in with values; e.g in this code, arr would be arr[0] = 0, arr[1] = 11, arr[2] = 22, arr[3] = 33, arr[4] == 44,
 5. Once the function returns, a is equal to arr and then b is equal to a, making them hold the same address within the heap that arr had.
-6. It then prints out the address of a and b, which are the same and a[2] and b[2] which are both 22.
+6. It then prints out the address of a and b, which are the same and a[2] and b[2], which are both 22.
 7. free(a) is called, freeing the memory address of a from the heap
 8. It then prints the address of b, which is still the same but is now dangling because the memory address is no longer on the heap.
-9. It then prints out b[2] again which is still 22 but is a dangling point
-10. b [3] then equals 1234
-11. 
+9. It then prints out b[2] again, which is still 22 but is a dangling pointer
+10. b[3] then equals 1234 and prints out b[3], which is 1234
+
+After the free(a), anything that uses b is a dangling pointer and has the chance to cause memory corruption.
+
+In terms of AI, I found that my AI was giving a and b different memory addresses after the b = a; line, which is not true because a and b are now both equal to the same memory address that was sorted into the heap by the variable arr inside of the make_numbers function. 
