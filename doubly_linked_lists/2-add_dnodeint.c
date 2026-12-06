@@ -3,7 +3,7 @@
 * add_dnodeint - Add node to head of list
 * @head: The current link list
 * @n: The int to add
-* Return: new
+* Return: head
 */
 
 dlistint_t *add_dnodeint(dlistint_t **head, const int n)
@@ -18,5 +18,5 @@ new->n = n;
 new->next = *head;
 new->prev = NULL;
 *head = new;
-return (new);
+return (*head);
 }
