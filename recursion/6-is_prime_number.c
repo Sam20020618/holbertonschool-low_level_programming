@@ -9,11 +9,11 @@
 
 int check_prime(int n, int num)
 {
-if (i > n / i)
+if (num > n / num)
 {
 return (1);
 }
-if (n % i == 0)
+if (n % num == 0)
 {
 return (0);
 }
