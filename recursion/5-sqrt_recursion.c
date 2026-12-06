@@ -16,7 +16,7 @@ if (number * number > n)
 {
 return (-1);
 }
-return(guess(n, number + 1));
+return (guess(n, number + 1));
 }
 
 
