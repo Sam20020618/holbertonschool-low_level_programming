@@ -16,7 +16,7 @@ if (head == NULL)
 return (-1);
 }
 temp = *head;
-while (temp != NULL && i < index - 1)
+while (temp != NULL && i < index)
 {
 temp = temp->next;
 i++;
