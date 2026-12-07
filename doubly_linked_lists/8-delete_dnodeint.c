@@ -1,0 +1,31 @@
+#include "lists.h"
+/**
+* delete_dnodeint_at_index - delete new node at index
+* @h: The link list
+* @idx: The index
+* Return: 1 or -1
+*/
+
+int delete_dnodeint_at_index(dlistint_t **head, unsigned int index)
+{
+unsigned int i = 0;
+dlistint_t *temp;
+
+if (h == NULL)
+{
+return (-1);
+}
+temp = *h;
+while (temp != NULL && i < index - 1)
+{
+temp = temp->next;
+i++;
+}
+if (temp == NULL)
+{
+return (-1);
+}
+temp->next = temp->next->next;
+temp->prev = temp->prev->prev;
+return (1);
+}
