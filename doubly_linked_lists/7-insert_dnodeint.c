@@ -10,27 +10,31 @@
 dlistint_t *insert_dnodeint_at_index(dlistint_t **h, unsigned int idx, int n)
 {
 unsigned int i;
-dlistint_t *new; 
+dlistint_t *new *temp;
+i = 0; 
 new = malloc(sizeof(dlistint_t));
 if (h == NULL || new == NULL)
 {
 return (NULL);
 }
+temp = *h;
 while (h != NULL)
 {
 if (i == idx)
 {
 new->n = n;
-new->prev = *h;
-new->next = h->next;
-(*h) = new;
+new->prev = temp;
+new->next = temp->next;
+temp->next->prev = new;
+temp->next = new;
+return (new);
 }
-*h = h->next;
+temp = temp->next;
 i++;
 }
 if (i < idx)
 {
 return (NULL);
 }
-return (*h);
+return (new);
 }
