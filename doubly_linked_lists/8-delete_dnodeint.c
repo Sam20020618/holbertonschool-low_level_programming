@@ -1,8 +1,8 @@
 #include "lists.h"
 /**
 * delete_dnodeint_at_index - delete new node at index
-* @h: The link list
-* @idx: The index
+* @head: The link list
+* @index: The index
 * Return: 1 or -1
 */
 
