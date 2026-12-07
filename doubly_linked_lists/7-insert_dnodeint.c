@@ -13,8 +13,9 @@ unsigned int i = 0;
 dlistint_t *new, *temp;
 
 if (h == NULL)
+{
 return (NULL);
-
+}
 if (idx == 0)
 {
 return (add_dnodeint(h, n));
@@ -31,7 +32,7 @@ return (NULL);
 if (temp->next == NULL)
 {
 return (add_dnodeint_end(h, n));
-}	
+}
 new = malloc(sizeof(dlistint_t));
 if (new == NULL)
 {
