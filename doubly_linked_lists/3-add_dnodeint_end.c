@@ -14,7 +14,7 @@ if (head == NULL || new == NULL)
 return (NULL);
 }
 new->n = n;
-new->prev = head;
+new->prev = *head;
 new->next = NULL;
 if (*head == NULL)
 {
