@@ -20,7 +20,7 @@ while (h != NULL)
 {
 if (i == idx)
 {
-new->n;
+new->n = n;
 new->prev = *h;
 new->next = h->next;
 *h = new;
