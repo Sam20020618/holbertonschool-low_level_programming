@@ -18,6 +18,10 @@ if (h == NULL || new == NULL)
 return (NULL);
 }
 temp = *h;
+if (idx == 0)
+{
+return (add_dnodeint(h, n));    
+}
 while (h != NULL)
 {
 if (i == idx)
