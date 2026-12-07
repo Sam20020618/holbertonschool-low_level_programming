@@ -1,8 +1,8 @@
 #include "lists.h"
 /**
-* print_dlistint - returns the index number in the link list
+* get_dnodeint_at_index - returns the index number in the link list
 * @head: The link list
-* @index: The index 
+* @index: The index
 * Return: head
 */
 
