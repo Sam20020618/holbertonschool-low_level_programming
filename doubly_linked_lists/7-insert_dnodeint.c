@@ -25,7 +25,7 @@ new->prev = *h;
 new->next = h->next;
 *h = new;
 }
-h = h->next;
+*h = h->next;
 i++;
 }
 if (i < idx)
