@@ -22,8 +22,12 @@ if (idx == 0)
 {
 return (add_dnodeint(h, n));    
 }
-while (h != NULL)
+while (temp != NULL)
 {
+if (temp == NULL)
+{
+return (NULL);
+}
 if (i == idx)
 {
 new->n = n;
