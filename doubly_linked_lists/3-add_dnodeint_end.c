@@ -27,6 +27,6 @@ while (temp->next != NULL)
 temp = temp->next;
 }
 temp->next = new;
-temp->prev = temp;
+new->prev = temp;
 return (new);
 }
