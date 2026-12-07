@@ -19,7 +19,7 @@ temp = *head;
 if (index == 0)
 {
 *head = temp->next;
-if(*head != NULL)
+if (*head != NULL)
 {
 (*head)->prev = NULL;
 free(temp);
