@@ -11,11 +11,11 @@ int delete_dnodeint_at_index(dlistint_t **head, unsigned int index)
 unsigned int i = 0;
 dlistint_t *temp;
 
-if (h == NULL)
+if (head == NULL)
 {
 return (-1);
 }
-temp = *h;
+temp = *head;
 while (temp != NULL && i < index - 1)
 {
 temp = temp->next;
