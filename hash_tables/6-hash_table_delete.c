@@ -14,7 +14,7 @@ if (ht == NULL)
 {
 return;
 }
-for (i = 0; i < ht->size)
+for (i = 0; i < ht->size; i++)
 {
 current = ht->array[i];
 while (current != NULL)
