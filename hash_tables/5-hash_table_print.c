@@ -1,9 +1,8 @@
 #include "hash_tables.h"
 /**
-* hash_table_get - write a key for an index
+* hash_table_print - Prints the hashtable
 * @ht: The hashtable
-* @key: The key
-* Return: table
+* Return: nothing
 */
 
 void hash_table_print(const hash_table_t *ht)
