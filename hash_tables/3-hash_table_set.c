@@ -33,6 +33,7 @@ return (new_node);
 
 /**
 * hash_table_set - add a value to the hash table
+* @ht: The hashtable
 * @key: The key
 * @value: The value of the key
 * Return: 1
