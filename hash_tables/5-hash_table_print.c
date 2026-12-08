@@ -15,7 +15,7 @@ if (ht != NULL)
 current_node = ht->array[index];
 while (current_node != NULL)
 {
-printf("%s: %d,", current_node->key, current_node->value);
+printf("%s: %s,", current_node->key, current_node->value);
 current_node = current_node->next;
 }
 }
