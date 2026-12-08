@@ -9,6 +9,7 @@ void hash_table_print(const hash_table_t *ht)
 {
 unsigned long int index;
 hash_node_t *current_node;
+char *sep = "";
 if (ht == NULL)
 {
 return;
@@ -20,7 +21,7 @@ current_node = ht->array[index];
 while (current_node != NULL)
 {
 printf("");
-printf("%s: %s, ", current_node->key, current_node->value);
+printf("%s'%s': '%s', ",sep, current_node->key, current_node->value);
 current_node = current_node->next;
 }
 }
