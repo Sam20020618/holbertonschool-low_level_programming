@@ -1,6 +1,6 @@
 #include "hash_tables.h"
 /**
-* key_index - write a key for an index
+* hash_table_get - write a key for an index
 * @ht: The hashtable
 * @key: The key
 * Return: table
