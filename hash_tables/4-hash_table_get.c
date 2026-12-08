@@ -19,7 +19,7 @@ return (NULL);
 index = key_index((const unsigned char *)key, ht->size);
 current_node = ht->array[index];
 
-while (current_node != '\0')
+while (current_node != NULL)
 {
 if (strcmp(current_node->key, key) == 0)
 {
