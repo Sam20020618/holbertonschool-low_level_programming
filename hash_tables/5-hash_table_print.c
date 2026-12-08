@@ -20,7 +20,6 @@ for (index = 0; index < ht->size; index++)
 current_node = ht->array[index];
 while (current_node != NULL)
 {
-printf("");
 printf("%s'%s': '%s', ",sep, current_node->key, current_node->value);
 current_node = current_node->next;
 }
