@@ -14,9 +14,9 @@ if (ht == NULL)
 return;
 }
 printf("{");
-current_node = ht->array[index];
 for (index = 0; index < ht->size; index++)
 {
+current_node = ht->array[index];
 while (current_node != NULL)
 {
 printf("%s: %s,", current_node->key, current_node->value);
