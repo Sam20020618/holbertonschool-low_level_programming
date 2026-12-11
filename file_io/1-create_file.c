@@ -23,7 +23,7 @@ if (fd == -1)
 {
 return (-1);
 }
-if (text_content !=)
+if (text_content != NULL)
 {
 while (text_content[len] != '\0')
 {
