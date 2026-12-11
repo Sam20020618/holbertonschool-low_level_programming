@@ -29,7 +29,7 @@ while (text_content[len] != '\0')
 {
 len++;
 }
-while((size_t)written < len)
+while ((size_t)written < len)
 {
 ret = write(fd, text_content + written, len - written);
 if (ret == -1)
