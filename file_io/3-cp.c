@@ -3,7 +3,7 @@
 * close_file - Closes a file
 * @fd: The file to close
 */
-close_file(int fd)
+void close_file(int fd)
 {
 if (close(fd) == -1)
 {
@@ -19,12 +19,12 @@ exit(100);
 * @file_from: Name of the source file.
 * @file_to: Name of the destination file.
 */
-copy_file(int fd_from, int fd_to, char *file_from, char *file_to)
+void copy_file(int fd_from, int fd_to, char *file_from, char *file_to)
 {
 ssize_t bytes_read, bytes_written;
-char buffer[BUFFER_SIZE];
+char buffer[1024];
 
-while ((bytes_read = read(fd_from, buffer, BUFFER_SIZE)) > 0)
+while ((bytes_read = read(fd_from, buffer, sizeof(buffer))) > 0)
 {
 bytes_written = write(fd_to, buffer, bytes_read);
 if (bytes_written == -1 || bytes_written != bytes_read)
@@ -61,7 +61,7 @@ dprintf(STDERR_FILENO, "Usage: cp file_from file_to\n");
 exit(97); 
 }
 
-fd_from = open(argv[1], O_RDONLY)
+fd_from = open(argv[1], O_RDONLY);
 if (fd_from == -1)
 {
 dprintf(STDERR_FILENO, "Error: Can't read from file %s\n", argv[1]);
