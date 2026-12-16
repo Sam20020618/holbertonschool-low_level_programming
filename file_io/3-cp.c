@@ -58,7 +58,7 @@ int fd_from, fd_to;
 if (argc != 3)
 {
 dprintf(STDERR_FILENO, "Usage: cp file_from file_to\n");
-exit(97); 
+exit(97);
 }
 
 fd_from = open(argv[1], O_RDONLY);
